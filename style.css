@@ -1,0 +1,121 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, #0b3c5d, #328cc1);
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Botões de Filtro */
+.filter-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    border: none;
+    background-color: #d9b310;
+    color: #1d2731;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover, .filter-btn.active {
+    background-color: #1d2731;
+    color: white;
+}
+
+/* Grid do Blog */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto padding;
+    padding: 0 2rem 3rem 2rem;
+}
+
+/* Cards das Baleias */
+.whale-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.whale-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Imagens dos Cards (Cores representativas - substitua por URL de fotos reais no 'background') */
+.card-image {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+.b-azul { background-color: #4a777a; }
+.b-jubarte { background-color: #3b5998; }
+.b-cachalote { background-color: #555555; }
+.b-orca { background-color: #222222; }
+
+/* Conteúdo do Card */
+.card-content {
+    padding: 1.5rem;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #e1f5fe;
+    color: #0288d1;
+    padding: 3px 10px;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    margin-bottom: 0.8rem;
+}
+
+.card-content h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: #0b3c5d;
+}
+
+.card-content p {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+/* Rodapé */
+footer {
+    background-color: #1d2731;
+    color: #f0f4f8;
+    text-align: center;
+    padding: 1.5rem 1rem;
+    margin-top: auto;
+}

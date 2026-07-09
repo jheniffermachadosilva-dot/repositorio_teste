@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo das Baleias - Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mundo das Baleias 🐋</h1>
+        <p>Explore o fascinante universo dos gigantes dos oceanos</p>
+    </header>
+
+    <section class="filter-container">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="barba">Baleias de Barba (Misticetos)</button>
+        <button class="filter-btn" data-filter="dente">Baleias com Dentes (Odoncetos)</button>
+    </section>
+
+    <main class="blog-grid">
+        
+        <article class="whale-card" data-category="barba">
+            <div class="card-image b-azul"></div>
+            <div class="card-content">
+                <span class="tag">Baleia de Barba</span>
+                <h2>Baleia-Azul</h2>
+                <p>O maior animal que já existiu na Terra. Pode atingir até 30 metros de comprimento e pesar mais de 180 toneladas. Alimenta-se quase exclusivamente de pequenos crustáceos chamados krill.</p>
+            </div>
+        </article>
+
+        <article class="whale-card" data-category="barba">
+            <div class="card-image b-jubarte"></div>
+            <div class="card-content">
+                <span class="tag">Baleia de Barba</span>
+                <h2>Baleia-Jubarte</h2>
+                <p>Conhecida por seus saltos espetaculares fora d'água e por suas canções complexas. Elas migram anualmente das áreas de alimentação polares para águas tropicais para se reproduzir.</p>
+            </div>
+        </article>
+
+        <article class="whale-card" data-category="dente">
+            <div class="card-image b-cachalote"></div>
+            <div class="card-content">
+                <span class="tag">Baleia com Dentes</span>
+                <h2>Cachalote</h2>
+                <p>Famosa pela literatura (Moby Dick), a Cachalote possui o maior cérebro de qualquer criatura viva. Ela consegue mergulhar a profundidades extremas de até 2.000 metros para caçar lulas-gigantes.</p>
+            </div>
+        </article>
+
+        <article class="whale-card" data-category="dente">
+            <div class="card-image b-orca"></div>
+            <div class="card-content">
+                <span class="tag">Baleia com Dentes</span>
+                <h2>Orca</h2>
+                <p>Embora seja tecnicamente da família dos golfinhos, a Orca é conhecida como a "baleia assassina" (uma tradução incorreta de 'matadora de baleias'). São predadores extremamente inteligentes e sociais.</p>
+            </div>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Blog Mundo das Baleias. Criado para amantes da vida marinha.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
